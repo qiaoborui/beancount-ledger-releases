@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.14",
+          "buildVersion": "114",
+          "date": "2026-11-30T10:04:12Z",
+          "localizedDescription": "## 修复\n- 修复首次打开账本助手侧边栏时，历史记录可能整片显示为灰色占位、要收起再拉开才恢复正常的问题（#764）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.14/LedgerMobile-0.1.14-114-SideStore.ipa",
+          "size": 43438318,
+          "sha256": "008ecbdbbe66118283417043643fd8d22272d08587233ae0e3dc59cdd3d99a3d",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "113",
           "date": "2026-11-30T07:01:24Z",
@@ -144,11 +154,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.13",
-      "versionDate": "2026-11-30T07:01:24Z",
-      "versionDescription": "## 改进\n- 导入页改为卡片式布局，底部按钮不再被标签栏压住（#762）\n## 修复\n- 小组件「问助手」直接进入账本助手，不再先经过概览页（#761）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.13/LedgerMobile-0.1.13-113-SideStore.ipa",
-      "size": 43435752
+      "version": "0.1.14",
+      "versionDate": "2026-11-30T10:04:12Z",
+      "versionDescription": "## 修复\n- 修复首次打开账本助手侧边栏时，历史记录可能整片显示为灰色占位、要收起再拉开才恢复正常的问题（#764）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.14/LedgerMobile-0.1.14-114-SideStore.ipa",
+      "size": 43438318
     }
   ],
   "news": []
