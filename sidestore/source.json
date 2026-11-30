@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "115",
+          "date": "2026-11-30T17:09:29Z",
+          "localizedDescription": "## 修复\n- 修复首页问候语上方的豆豆待机时几乎像一张静态图的问题：呼吸更快更深，每两次呼吸有一次明显的提气，枝叶摆动和眨眼幅度都更大（#765）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.15/LedgerMobile-0.1.15-115-SideStore.ipa",
+          "size": 43438523,
+          "sha256": "19ac38fa11ea43c0243c63cc31e9e1c4acba48fd2d5d1437e06cb6f9e7415a6b",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "114",
           "date": "2026-11-30T10:04:12Z",
@@ -154,11 +164,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.14",
-      "versionDate": "2026-11-30T10:04:12Z",
-      "versionDescription": "## 修复\n- 修复首次打开账本助手侧边栏时，历史记录可能整片显示为灰色占位、要收起再拉开才恢复正常的问题（#764）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.14/LedgerMobile-0.1.14-114-SideStore.ipa",
-      "size": 43438318
+      "version": "0.1.15",
+      "versionDate": "2026-11-30T17:09:29Z",
+      "versionDescription": "## 修复\n- 修复首页问候语上方的豆豆待机时几乎像一张静态图的问题：呼吸更快更深，每两次呼吸有一次明显的提气，枝叶摆动和眨眼幅度都更大（#765）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.15/LedgerMobile-0.1.15-115-SideStore.ipa",
+      "size": 43438523
     }
   ],
   "news": []
