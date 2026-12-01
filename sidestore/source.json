@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "118",
+          "date": "2026-12-01T15:27:41Z",
+          "localizedDescription": "## 修复\n- 修复 iPad 上账本助手「历史对话」与侧边栏叠成两个左栏、面板半透明的问题；历史改为弹出的面板，打开时只有它可交互（#772）\n- 修复每月 1 日小组件预览显示空月份、分类占比条不显示的问题（#770）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.18/LedgerMobile-0.1.18-118-SideStore.ipa",
+          "size": 43514551,
+          "sha256": "c1d028bb0b188131ea2f6097398b940aa6b9b2bff30ff5ef61113a2520b7ff66",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "117",
           "date": "2026-12-01T08:35:51Z",
@@ -184,11 +194,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.17",
-      "versionDate": "2026-12-01T08:35:51Z",
-      "versionDescription": "## 改进\n- 标签栏不再区分 iOS 版本，所有系统都用同一套实现；打开账本助手或制品页时标签栏留在最上层（#768）\n- 标签栏长按弹出快捷入口；切换标签时不再有横向滑动动画（#768）\n- iPad 侧边栏改用与标签栏一致的样式：实心选中图标、滑动的胶囊选中底、iOS 26 上为 Liquid Glass，长按可以「记一笔」或「搜索」（#769）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.17/LedgerMobile-0.1.17-117-SideStore.ipa",
-      "size": 43514775
+      "version": "0.1.18",
+      "versionDate": "2026-12-01T15:27:41Z",
+      "versionDescription": "## 修复\n- 修复 iPad 上账本助手「历史对话」与侧边栏叠成两个左栏、面板半透明的问题；历史改为弹出的面板，打开时只有它可交互（#772）\n- 修复每月 1 日小组件预览显示空月份、分类占比条不显示的问题（#770）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.18/LedgerMobile-0.1.18-118-SideStore.ipa",
+      "size": 43514551
     }
   ],
   "news": []
