@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.17",
+          "buildVersion": "117",
+          "date": "2026-12-01T08:35:51Z",
+          "localizedDescription": "## 改进\n- 标签栏不再区分 iOS 版本，所有系统都用同一套实现；打开账本助手或制品页时标签栏留在最上层（#768）\n- 标签栏长按弹出快捷入口；切换标签时不再有横向滑动动画（#768）\n- iPad 侧边栏改用与标签栏一致的样式：实心选中图标、滑动的胶囊选中底、iOS 26 上为 Liquid Glass，长按可以「记一笔」或「搜索」（#769）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.17/LedgerMobile-0.1.17-117-SideStore.ipa",
+          "size": 43514775,
+          "sha256": "01a936c32679882bc85a1894d01585cba6a73f7c2d26445c2d92763d438a8a80",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "116",
           "date": "2026-12-01T02:49:39Z",
@@ -174,11 +184,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.16",
-      "versionDate": "2026-12-01T02:49:39Z",
-      "versionDescription": "## 修复\n- 修复账本助手语音输入超过约 15 秒后丢失前面已识别内容的问题（#766）\n\n## 改进\n- iOS 26 及以上把标签栏换成 Liquid Glass 镜片，支持拖动切换、长按打开快捷入口（#767）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.16/LedgerMobile-0.1.16-116-SideStore.ipa",
-      "size": 43511570
+      "version": "0.1.17",
+      "versionDate": "2026-12-01T08:35:51Z",
+      "versionDescription": "## 改进\n- 标签栏不再区分 iOS 版本，所有系统都用同一套实现；打开账本助手或制品页时标签栏留在最上层（#768）\n- 标签栏长按弹出快捷入口；切换标签时不再有横向滑动动画（#768）\n- iPad 侧边栏改用与标签栏一致的样式：实心选中图标、滑动的胶囊选中底、iOS 26 上为 Liquid Glass，长按可以「记一笔」或「搜索」（#769）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.17/LedgerMobile-0.1.17-117-SideStore.ipa",
+      "size": 43514775
     }
   ],
   "news": []
