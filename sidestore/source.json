@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "116",
+          "date": "2026-12-01T02:49:39Z",
+          "localizedDescription": "## 修复\n- 修复账本助手语音输入超过约 15 秒后丢失前面已识别内容的问题（#766）\n\n## 改进\n- iOS 26 及以上把标签栏换成 Liquid Glass 镜片，支持拖动切换、长按打开快捷入口（#767）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.16/LedgerMobile-0.1.16-116-SideStore.ipa",
+          "size": 43511570,
+          "sha256": "ff55804417966efd21d1f684caf060e440d8b3ac817992d471097627b39cb539",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "115",
           "date": "2026-11-30T17:09:29Z",
@@ -164,11 +174,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.15",
-      "versionDate": "2026-11-30T17:09:29Z",
-      "versionDescription": "## 修复\n- 修复首页问候语上方的豆豆待机时几乎像一张静态图的问题：呼吸更快更深，每两次呼吸有一次明显的提气，枝叶摆动和眨眼幅度都更大（#765）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.15/LedgerMobile-0.1.15-115-SideStore.ipa",
-      "size": 43438523
+      "version": "0.1.16",
+      "versionDate": "2026-12-01T02:49:39Z",
+      "versionDescription": "## 修复\n- 修复账本助手语音输入超过约 15 秒后丢失前面已识别内容的问题（#766）\n\n## 改进\n- iOS 26 及以上把标签栏换成 Liquid Glass 镜片，支持拖动切换、长按打开快捷入口（#767）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.16/LedgerMobile-0.1.16-116-SideStore.ipa",
+      "size": 43511570
     }
   ],
   "news": []
