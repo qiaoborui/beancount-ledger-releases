@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.1.19",
+          "buildVersion": "119",
+          "date": "2026-12-02T17:05:38Z",
+          "localizedDescription": "## 改进\n- 新增自定义 CSV 导入渠道：导入页按渠道数据生成，账单在设备上解析，离线也能预览和导入；渠道被移除后，旧账单仍保留并标记为「渠道已移除」（#781）\n- 新增「自建机构」账户：填写机构名、可选账户代码和任意币种即可开户，账户写入账本，重启后仍在；批量编辑可统一设置资金账户（#781）\n\n## 修复\n- 空账本不再回落到账本里不存在的账户：导入和记账使用账本已有的资金账户，缺少时提示先添加账户，预览会列出账本缺少的账户（#777）\n- 关闭的标签菜单不再把不可见按钮留在无障碍树中，VoiceOver 不会再停留在看不见的菜单行上（#779）\n- 账本助手的图表或卡片解析失败时，下一轮会把失败信息告诉模型，残缺的图和原始 JSON 不再反复出现（#775）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.19/LedgerMobile-0.1.19-119-SideStore.ipa",
+          "size": 43583123,
+          "sha256": "3c0c9b7049c5569aeaccb6165eef138cbe8e2dc0924b2a23c031e51fef6084f7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.18",
           "buildVersion": "118",
           "date": "2026-12-01T15:27:41Z",
@@ -194,11 +204,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.18",
-      "versionDate": "2026-12-01T15:27:41Z",
-      "versionDescription": "## 修复\n- 修复 iPad 上账本助手「历史对话」与侧边栏叠成两个左栏、面板半透明的问题；历史改为弹出的面板，打开时只有它可交互（#772）\n- 修复每月 1 日小组件预览显示空月份、分类占比条不显示的问题（#770）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.18/LedgerMobile-0.1.18-118-SideStore.ipa",
-      "size": 43514551
+      "version": "0.1.19",
+      "versionDate": "2026-12-02T17:05:38Z",
+      "versionDescription": "## 改进\n- 新增自定义 CSV 导入渠道：导入页按渠道数据生成，账单在设备上解析，离线也能预览和导入；渠道被移除后，旧账单仍保留并标记为「渠道已移除」（#781）\n- 新增「自建机构」账户：填写机构名、可选账户代码和任意币种即可开户，账户写入账本，重启后仍在；批量编辑可统一设置资金账户（#781）\n\n## 修复\n- 空账本不再回落到账本里不存在的账户：导入和记账使用账本已有的资金账户，缺少时提示先添加账户，预览会列出账本缺少的账户（#777）\n- 关闭的标签菜单不再把不可见按钮留在无障碍树中，VoiceOver 不会再停留在看不见的菜单行上（#779）\n- 账本助手的图表或卡片解析失败时，下一轮会把失败信息告诉模型，残缺的图和原始 JSON 不再反复出现（#775）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.19/LedgerMobile-0.1.19-119-SideStore.ipa",
+      "size": 43583123
     }
   ],
   "news": []
