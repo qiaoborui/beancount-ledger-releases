@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "201",
+          "date": "2026-12-03T09:31:45Z",
+          "localizedDescription": "## 改进\n- 保存提示统一为顶部状态条，不再弹出灵动岛（#794）\n- 三套界面样式合并为一套，各页面观感一致（#795）\n\n## 修复\n- 助手历史抽屉打开时，底部 tab 栏随主界面一起右移（#787）\n- 抽屉打开时底部不再留出空白，缩小的 tab 栏不再贴着底边（#788）\n- 助手页冷启动后 VoiceOver 能重新读到页面内容（#792）\n\n## 移除\n- 移除性能录制入口与录制页（#791）\n- 移除定时任务/自动化功能及其入口（#793）\n- 移除配色方案设置，界面外观跟随系统亮暗（#796）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.1/LedgerMobile-0.2.1-201-SideStore.ipa",
+          "size": 43287275,
+          "sha256": "1868bc302b8617d60036124c6d3feb202c3d3b0305745be578e144ef9fb94d44",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.19",
           "buildVersion": "119",
           "date": "2026-12-02T17:05:38Z",
@@ -204,11 +214,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.1.19",
-      "versionDate": "2026-12-02T17:05:38Z",
-      "versionDescription": "## 改进\n- 新增自定义 CSV 导入渠道：导入页按渠道数据生成，账单在设备上解析，离线也能预览和导入；渠道被移除后，旧账单仍保留并标记为「渠道已移除」（#781）\n- 新增「自建机构」账户：填写机构名、可选账户代码和任意币种即可开户，账户写入账本，重启后仍在；批量编辑可统一设置资金账户（#781）\n\n## 修复\n- 空账本不再回落到账本里不存在的账户：导入和记账使用账本已有的资金账户，缺少时提示先添加账户，预览会列出账本缺少的账户（#777）\n- 关闭的标签菜单不再把不可见按钮留在无障碍树中，VoiceOver 不会再停留在看不见的菜单行上（#779）\n- 账本助手的图表或卡片解析失败时，下一轮会把失败信息告诉模型，残缺的图和原始 JSON 不再反复出现（#775）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.1.19/LedgerMobile-0.1.19-119-SideStore.ipa",
-      "size": 43583123
+      "version": "0.2.1",
+      "versionDate": "2026-12-03T09:31:45Z",
+      "versionDescription": "## 改进\n- 保存提示统一为顶部状态条，不再弹出灵动岛（#794）\n- 三套界面样式合并为一套，各页面观感一致（#795）\n\n## 修复\n- 助手历史抽屉打开时，底部 tab 栏随主界面一起右移（#787）\n- 抽屉打开时底部不再留出空白，缩小的 tab 栏不再贴着底边（#788）\n- 助手页冷启动后 VoiceOver 能重新读到页面内容（#792）\n\n## 移除\n- 移除性能录制入口与录制页（#791）\n- 移除定时任务/自动化功能及其入口（#793）\n- 移除配色方案设置，界面外观跟随系统亮暗（#796）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.1/LedgerMobile-0.2.1-201-SideStore.ipa",
+      "size": 43287275
     }
   ],
   "news": []
