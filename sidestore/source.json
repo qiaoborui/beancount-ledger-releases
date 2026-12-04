@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "204",
+          "date": "2026-12-04T11:41:57Z",
+          "localizedDescription": "## 新增\n- 「更多」页可以自定义：把常用入口固定到顶部、拖动排序、隐藏不用的入口，随时恢复默认布局（#828）\n- 导入账单时按付款方式按需新建付款账户，也可以对应到已有账户，并记住这些对应关系；开账向导不再默认开一堆账户（#823）\n## 改进\n- 「更多」「助手设置」「模型与密钥」改为卡片式布局，去掉了行间分隔线；思考强度、写入账本方式、对话显示直接在页面上切换（#828）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.4/LedgerMobile-0.2.4-204-SideStore.ipa",
+          "size": 39619449,
+          "sha256": "30d64b1c9db0a5c24d0bfb26a64f13be59e9818ce3265d5fada8b7f0c353caa7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.3",
           "buildVersion": "203",
           "date": "2026-12-04T06:34:56Z",
@@ -234,11 +244,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.3",
-      "versionDate": "2026-12-04T06:34:56Z",
-      "versionDescription": "## 改进\n- App 更名为 BeanPilot：主屏幕名称、界面文案、小组件、快捷指令和分享文本里的名字同步更新（#826）\n\n## 修复\n- 订阅页读不到订阅商品时，不再一直转圈，会给出说明和「重试」（#824）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.3/LedgerMobile-0.2.3-203-SideStore.ipa",
-      "size": 39490807
+      "version": "0.2.4",
+      "versionDate": "2026-12-04T11:41:57Z",
+      "versionDescription": "## 新增\n- 「更多」页可以自定义：把常用入口固定到顶部、拖动排序、隐藏不用的入口，随时恢复默认布局（#828）\n- 导入账单时按付款方式按需新建付款账户，也可以对应到已有账户，并记住这些对应关系；开账向导不再默认开一堆账户（#823）\n## 改进\n- 「更多」「助手设置」「模型与密钥」改为卡片式布局，去掉了行间分隔线；思考强度、写入账本方式、对话显示直接在页面上切换（#828）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.4/LedgerMobile-0.2.4-204-SideStore.ipa",
+      "size": 39619449
     }
   ],
   "news": []
