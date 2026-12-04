@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.2",
+          "buildVersion": "202",
+          "date": "2026-12-04T02:29:28Z",
+          "localizedDescription": "## 新功能\n- 内置 AI 模型：不用自己准备 API Key，账本助手和 AI 开账开箱即用。免费档含少量额度，Pro 订阅（月付 / 年付）含更多每月额度，额度用完会给出订阅和手动开账两条路（#801 #812）\n- 发给 AI 之前先说明发给谁、发什么，你同意后才会发出，可在「助手设置 → 数据授权」撤回（#802）\n- 欢迎页简化为「从零新建 / 我已有账本 / 示例账本」，可以先看示例账本再决定；英文界面打开英文示例账本（#807 #809 #819）\n- 内置 Linux 改为点了才下载，不再随 App 一起安装（#803）\n- 补齐英文界面（#810）\n\n## 改进\n- App 更名为 Bean Ledger，界面、分享文本、小组件和快捷指令里的名字同步更新（#821 #822）\n- 通知权限等助手回答超过 8 秒后才询问，不再挡住第一条回答（#814）\n- iPad：欢迎页限宽，助手页的消息不再被侧边栏盖住（#817 #818）\n\n## 修复\n- 批量加标签时，「应用」不再被键盘挡住、点成字母（#816）\n- 示例账本不再出现未来日期（#818）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.2/LedgerMobile-0.2.2-202-SideStore.ipa",
+          "size": 39492705,
+          "sha256": "48fd01ff254248f75a8115298559a4f11b4c66f56a5f417846301c7c91bbb8a0",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.1",
           "buildVersion": "201",
           "date": "2026-12-03T09:31:45Z",
@@ -214,11 +224,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-03T09:31:45Z",
-      "versionDescription": "## 改进\n- 保存提示统一为顶部状态条，不再弹出灵动岛（#794）\n- 三套界面样式合并为一套，各页面观感一致（#795）\n\n## 修复\n- 助手历史抽屉打开时，底部 tab 栏随主界面一起右移（#787）\n- 抽屉打开时底部不再留出空白，缩小的 tab 栏不再贴着底边（#788）\n- 助手页冷启动后 VoiceOver 能重新读到页面内容（#792）\n\n## 移除\n- 移除性能录制入口与录制页（#791）\n- 移除定时任务/自动化功能及其入口（#793）\n- 移除配色方案设置，界面外观跟随系统亮暗（#796）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.1/LedgerMobile-0.2.1-201-SideStore.ipa",
-      "size": 43287275
+      "version": "0.2.2",
+      "versionDate": "2026-12-04T02:29:28Z",
+      "versionDescription": "## 新功能\n- 内置 AI 模型：不用自己准备 API Key，账本助手和 AI 开账开箱即用。免费档含少量额度，Pro 订阅（月付 / 年付）含更多每月额度，额度用完会给出订阅和手动开账两条路（#801 #812）\n- 发给 AI 之前先说明发给谁、发什么，你同意后才会发出，可在「助手设置 → 数据授权」撤回（#802）\n- 欢迎页简化为「从零新建 / 我已有账本 / 示例账本」，可以先看示例账本再决定；英文界面打开英文示例账本（#807 #809 #819）\n- 内置 Linux 改为点了才下载，不再随 App 一起安装（#803）\n- 补齐英文界面（#810）\n\n## 改进\n- App 更名为 Bean Ledger，界面、分享文本、小组件和快捷指令里的名字同步更新（#821 #822）\n- 通知权限等助手回答超过 8 秒后才询问，不再挡住第一条回答（#814）\n- iPad：欢迎页限宽，助手页的消息不再被侧边栏盖住（#817 #818）\n\n## 修复\n- 批量加标签时，「应用」不再被键盘挡住、点成字母（#816）\n- 示例账本不再出现未来日期（#818）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.2/LedgerMobile-0.2.2-202-SideStore.ipa",
+      "size": 39492705
     }
   ],
   "news": []
