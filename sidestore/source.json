@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "206",
+          "date": "2026-12-05T02:40:23Z",
+          "localizedDescription": "## 改进\n- 本版暂不开放内购：AI 助手对所有人可用，可以直接用自己的 API Key，也可以用内置模型的免费额度；账本、报表、导入、分类等其余功能不变，一直免费（#833）\n- 更多页、助手页和助手设置里不再出现购买入口；内置模型额度用完时，提示可以改用自己的 API Key（#833）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.6/LedgerMobile-0.2.6-206-SideStore.ipa",
+          "size": 39731008,
+          "sha256": "8e1577258fc11dfc30432589df1759a34edf41088058c2561fb84d0c226aedb0",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "205",
           "date": "2026-12-05T01:41:09Z",
@@ -254,11 +264,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.5",
-      "versionDate": "2026-12-05T01:41:09Z",
-      "versionDescription": "## 新功能\n- 内购重做：除「AI 助手」外，所有功能永久免费；助手可一次性买断解锁（可自带 API Key），或订阅月付 / 年付，订阅另含每月内置模型额度。未购买时仍可用免费内置额度试用助手。更多页、助手引导页和助手设置都能进入同一个购买页（#832）\n- 助手自动写入账本后，显示这次改动的摘要；导入表格里新增分类列（#831）\n## 改进\n- 分类管理与新建分类改用卡片布局（#830）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.5/LedgerMobile-0.2.5-205-SideStore.ipa",
-      "size": 39738098
+      "version": "0.2.6",
+      "versionDate": "2026-12-05T02:40:23Z",
+      "versionDescription": "## 改进\n- 本版暂不开放内购：AI 助手对所有人可用，可以直接用自己的 API Key，也可以用内置模型的免费额度；账本、报表、导入、分类等其余功能不变，一直免费（#833）\n- 更多页、助手页和助手设置里不再出现购买入口；内置模型额度用完时，提示可以改用自己的 API Key（#833）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.6/LedgerMobile-0.2.6-206-SideStore.ipa",
+      "size": 39731008
     }
   ],
   "news": []
