@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.7",
+          "buildVersion": "207",
+          "date": "2026-12-05T06:44:09Z",
+          "localizedDescription": "## 改进\n- 重新开放助手购买：买断或订阅后解锁助手和自己的 API Key，其它功能依然永久免费（#835）\n## 修复\n- 修复购买成功后仍显示「试用中」、恢复购买找不到购买记录的问题；找到了记录但没通过 App Store 验证时，会明确提示原因（#835）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.7/LedgerMobile-0.2.7-207-SideStore.ipa",
+          "size": 39743811,
+          "sha256": "f2d20feb93e435d682fe60455ad26c28f9dfd753900fbb948f2af43a06c72804",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.6",
           "buildVersion": "206",
           "date": "2026-12-05T02:40:23Z",
@@ -264,11 +274,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.6",
-      "versionDate": "2026-12-05T02:40:23Z",
-      "versionDescription": "## 改进\n- 本版暂不开放内购：AI 助手对所有人可用，可以直接用自己的 API Key，也可以用内置模型的免费额度；账本、报表、导入、分类等其余功能不变，一直免费（#833）\n- 更多页、助手页和助手设置里不再出现购买入口；内置模型额度用完时，提示可以改用自己的 API Key（#833）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.6/LedgerMobile-0.2.6-206-SideStore.ipa",
-      "size": 39731008
+      "version": "0.2.7",
+      "versionDate": "2026-12-05T06:44:09Z",
+      "versionDescription": "## 改进\n- 重新开放助手购买：买断或订阅后解锁助手和自己的 API Key，其它功能依然永久免费（#835）\n## 修复\n- 修复购买成功后仍显示「试用中」、恢复购买找不到购买记录的问题；找到了记录但没通过 App Store 验证时，会明确提示原因（#835）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.7/LedgerMobile-0.2.7-207-SideStore.ipa",
+      "size": 39743811
     }
   ],
   "news": []
