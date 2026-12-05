@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.8",
+          "buildVersion": "208",
+          "date": "2026-12-05T08:52:49Z",
+          "localizedDescription": "## 改进\n- AI 开账：选了支付宝、微信、银行卡或信用卡后，自动勾好对应的账单导入，助手会主动告诉你导入规则已经备好（#836）\n- AI 开账：勾上支付宝或微信后，会问你绑了哪几张银行卡、尾号是多少；建账时按每张卡生成导入规则，账单会自动记到对的账户（#836）\n- AI 开账：顶部新增豆豆，会随着等待回答、思考、调用工具、完成一步或出错变换动作和状态，点芯片时也会跟着弹一下（#836）\n- AI 开账：各步骤的卡片、回复和进度加了过渡动画，提交后新回复从卡片顶部出现，不再留下一大片空白（#836）\n## 修复\n- 修复 AI 开账里选择 iCloud 存储时提示 storage \"icloud\" must be device or git 的问题（#836）\n- 修复在支出分类里取消勾选后分类直接消失的问题，现在会留在原处，可以再勾回来（#836）\n- 修复连续选择多个账户时页面被往下挤的问题（#836）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.8/LedgerMobile-0.2.8-208-SideStore.ipa",
+          "size": 39827557,
+          "sha256": "d946912a62a93afdd13f8001c97e55258e3bfc25ef4cd1f9ea1afd2f4d39d556",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.7",
           "buildVersion": "207",
           "date": "2026-12-05T06:44:09Z",
@@ -274,11 +284,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.7",
-      "versionDate": "2026-12-05T06:44:09Z",
-      "versionDescription": "## 改进\n- 重新开放助手购买：买断或订阅后解锁助手和自己的 API Key，其它功能依然永久免费（#835）\n## 修复\n- 修复购买成功后仍显示「试用中」、恢复购买找不到购买记录的问题；找到了记录但没通过 App Store 验证时，会明确提示原因（#835）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.7/LedgerMobile-0.2.7-207-SideStore.ipa",
-      "size": 39743811
+      "version": "0.2.8",
+      "versionDate": "2026-12-05T08:52:49Z",
+      "versionDescription": "## 改进\n- AI 开账：选了支付宝、微信、银行卡或信用卡后，自动勾好对应的账单导入，助手会主动告诉你导入规则已经备好（#836）\n- AI 开账：勾上支付宝或微信后，会问你绑了哪几张银行卡、尾号是多少；建账时按每张卡生成导入规则，账单会自动记到对的账户（#836）\n- AI 开账：顶部新增豆豆，会随着等待回答、思考、调用工具、完成一步或出错变换动作和状态，点芯片时也会跟着弹一下（#836）\n- AI 开账：各步骤的卡片、回复和进度加了过渡动画，提交后新回复从卡片顶部出现，不再留下一大片空白（#836）\n## 修复\n- 修复 AI 开账里选择 iCloud 存储时提示 storage \"icloud\" must be device or git 的问题（#836）\n- 修复在支出分类里取消勾选后分类直接消失的问题，现在会留在原处，可以再勾回来（#836）\n- 修复连续选择多个账户时页面被往下挤的问题（#836）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.8/LedgerMobile-0.2.8-208-SideStore.ipa",
+      "size": 39827557
     }
   ],
   "news": []
