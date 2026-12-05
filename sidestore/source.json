@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.5",
+          "buildVersion": "205",
+          "date": "2026-12-05T01:41:09Z",
+          "localizedDescription": "## 新功能\n- 内购重做：除「AI 助手」外，所有功能永久免费；助手可一次性买断解锁（可自带 API Key），或订阅月付 / 年付，订阅另含每月内置模型额度。未购买时仍可用免费内置额度试用助手。更多页、助手引导页和助手设置都能进入同一个购买页（#832）\n- 助手自动写入账本后，显示这次改动的摘要；导入表格里新增分类列（#831）\n## 改进\n- 分类管理与新建分类改用卡片布局（#830）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.5/LedgerMobile-0.2.5-205-SideStore.ipa",
+          "size": 39738098,
+          "sha256": "76ccaeab5c4d5e5f10debd5b143341435a595aa69e0c94c7a236c0127091dc73",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.4",
           "buildVersion": "204",
           "date": "2026-12-04T11:41:57Z",
@@ -244,11 +254,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.4",
-      "versionDate": "2026-12-04T11:41:57Z",
-      "versionDescription": "## 新增\n- 「更多」页可以自定义：把常用入口固定到顶部、拖动排序、隐藏不用的入口，随时恢复默认布局（#828）\n- 导入账单时按付款方式按需新建付款账户，也可以对应到已有账户，并记住这些对应关系；开账向导不再默认开一堆账户（#823）\n## 改进\n- 「更多」「助手设置」「模型与密钥」改为卡片式布局，去掉了行间分隔线；思考强度、写入账本方式、对话显示直接在页面上切换（#828）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.4/LedgerMobile-0.2.4-204-SideStore.ipa",
-      "size": 39619449
+      "version": "0.2.5",
+      "versionDate": "2026-12-05T01:41:09Z",
+      "versionDescription": "## 新功能\n- 内购重做：除「AI 助手」外，所有功能永久免费；助手可一次性买断解锁（可自带 API Key），或订阅月付 / 年付，订阅另含每月内置模型额度。未购买时仍可用免费内置额度试用助手。更多页、助手引导页和助手设置都能进入同一个购买页（#832）\n- 助手自动写入账本后，显示这次改动的摘要；导入表格里新增分类列（#831）\n## 改进\n- 分类管理与新建分类改用卡片布局（#830）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.5/LedgerMobile-0.2.5-205-SideStore.ipa",
+      "size": 39738098
     }
   ],
   "news": []
