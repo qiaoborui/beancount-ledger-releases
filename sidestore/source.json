@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.10",
+          "buildVersion": "210",
+          "date": "2026-12-07T01:15:22Z",
+          "localizedDescription": "## 改进\n- 产物页的卡片预览加了模糊处理，金额不再能直接看清（#844）\n## 修复\n- 修复冷启动后打开助手侧边栏一直显示灰色骨架的问题（#843）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.10/LedgerMobile-0.2.10-210-SideStore.ipa",
+          "size": 39852915,
+          "sha256": "e9f7081be814f4da2d087be41b937072c597292797bd551fc66fcccab11594f1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.9",
           "buildVersion": "209",
           "date": "2026-12-05T14:05:46Z",
@@ -294,11 +304,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.9",
-      "versionDate": "2026-12-05T14:05:46Z",
-      "versionDescription": "## 修复\n- 修复重启 App 后助手又显示「试用中」、要点恢复购买才解锁的问题：买断或订阅的状态会保留，冷启动第一帧就显示已解锁（#838）\n- 买断或订阅后立即解锁，不再被网络请求拖住；购买页会显示「购买中」「正在恢复」的进度（#838）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.9/LedgerMobile-0.2.9-209-SideStore.ipa",
-      "size": 39851314
+      "version": "0.2.10",
+      "versionDate": "2026-12-07T01:15:22Z",
+      "versionDescription": "## 改进\n- 产物页的卡片预览加了模糊处理，金额不再能直接看清（#844）\n## 修复\n- 修复冷启动后打开助手侧边栏一直显示灰色骨架的问题（#843）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.10/LedgerMobile-0.2.10-210-SideStore.ipa",
+      "size": 39852915
     }
   ],
   "news": []
