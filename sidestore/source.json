@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.12",
+          "buildVersion": "212",
+          "date": "2026-12-07T11:40:19Z",
+          "localizedDescription": "## 新功能\n- 演示模式：用虚构账本和 AI 记录展示全部功能（#850）\n- 产物可以分享成长图或 PDF（#854）\n- 支持用户自己组织目录的账本，app 写入的内容统一放进 beanpilot/ 子目录（#848）\n## 改进\n- 删除货币页（#852）\n- 启动页小豆平滑滑到账本助手，和系统启动页对齐（#851）\n- 会话列表长按不再出现外框，删除和置顶的动效更平滑（#853）\n## 修复\n- 修复修改账本名后提示找不到入口文件的问题（#847）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.12/LedgerMobile-0.2.12-212-SideStore.ipa",
+          "size": 39940439,
+          "sha256": "b07e19e1c364615aab7e22a08a5b4c7a07b3b1e844f8f7b699f3ad3846e72bf1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.11",
           "buildVersion": "211",
           "date": "2026-12-07T03:35:18Z",
@@ -314,11 +324,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.11",
-      "versionDate": "2026-12-07T03:35:18Z",
-      "versionDescription": "## 修复\n- 恢复 0.2.10 SideStore 版缺失的内置模型选项\n- 产物页卡片预览的模糊不再出现黑块和闪烁（#846）\n- 面容 ID 验证通过后马上打开助手侧边栏，不再停留在灰色骨架（#845）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.11/LedgerMobile-0.2.11-211-SideStore.ipa",
-      "size": 39851918
+      "version": "0.2.12",
+      "versionDate": "2026-12-07T11:40:19Z",
+      "versionDescription": "## 新功能\n- 演示模式：用虚构账本和 AI 记录展示全部功能（#850）\n- 产物可以分享成长图或 PDF（#854）\n- 支持用户自己组织目录的账本，app 写入的内容统一放进 beanpilot/ 子目录（#848）\n## 改进\n- 删除货币页（#852）\n- 启动页小豆平滑滑到账本助手，和系统启动页对齐（#851）\n- 会话列表长按不再出现外框，删除和置顶的动效更平滑（#853）\n## 修复\n- 修复修改账本名后提示找不到入口文件的问题（#847）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.12/LedgerMobile-0.2.12-212-SideStore.ipa",
+      "size": 39940439
     }
   ],
   "news": []
