@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "buildVersion": "213",
+          "date": "2026-12-07T17:07:19Z",
+          "localizedDescription": "## 新功能\n- 小豆跟着对话走：开聊后飞到状态行，答完站在操作按钮前；工具调用挂在步骤线上，调用多时自动收起、同类合并（#856）\n- 底栏长按菜单按页面给出操作（新对话、周报/月报、导入等），App 图标长按可进入演示模式（#857）\n## 改进\n- 账本助手空页面点输入框时，小豆和问候语跟着键盘上移，不再直接消失（#858）\n- 思考和工具详情的展开收起更顺，不再出现合不上、留白或文字重叠（#856）\n## 修复\n- 补上启动页小豆滑到账本助手的动画，0.2.12 中缺失（#855）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.13/LedgerMobile-0.2.13-213-SideStore.ipa",
+          "size": 40011134,
+          "sha256": "7491e61a372349703cfe8e55ec7dd6d714b0db4c6bac74fc79b9b9f27d2e7831",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.12",
           "buildVersion": "212",
           "date": "2026-12-07T11:40:19Z",
@@ -324,11 +334,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.12",
-      "versionDate": "2026-12-07T11:40:19Z",
-      "versionDescription": "## 新功能\n- 演示模式：用虚构账本和 AI 记录展示全部功能（#850）\n- 产物可以分享成长图或 PDF（#854）\n- 支持用户自己组织目录的账本，app 写入的内容统一放进 beanpilot/ 子目录（#848）\n## 改进\n- 删除货币页（#852）\n- 启动页小豆平滑滑到账本助手，和系统启动页对齐（#851）\n- 会话列表长按不再出现外框，删除和置顶的动效更平滑（#853）\n## 修复\n- 修复修改账本名后提示找不到入口文件的问题（#847）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.12/LedgerMobile-0.2.12-212-SideStore.ipa",
-      "size": 39940439
+      "version": "0.2.13",
+      "versionDate": "2026-12-07T17:07:19Z",
+      "versionDescription": "## 新功能\n- 小豆跟着对话走：开聊后飞到状态行，答完站在操作按钮前；工具调用挂在步骤线上，调用多时自动收起、同类合并（#856）\n- 底栏长按菜单按页面给出操作（新对话、周报/月报、导入等），App 图标长按可进入演示模式（#857）\n## 改进\n- 账本助手空页面点输入框时，小豆和问候语跟着键盘上移，不再直接消失（#858）\n- 思考和工具详情的展开收起更顺，不再出现合不上、留白或文字重叠（#856）\n## 修复\n- 补上启动页小豆滑到账本助手的动画，0.2.12 中缺失（#855）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.13/LedgerMobile-0.2.13-213-SideStore.ipa",
+      "size": 40011134
     }
   ],
   "news": []
