@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.15",
+          "buildVersion": "215",
+          "date": "2026-12-08T09:52:51Z",
+          "localizedDescription": "## 改进\n- 长按账本助手输入框直接开始语音输入，松开转成文字；轻点仍是正常编辑，弹键盘不再卡顿（#867）\n- 重做时间范围选择：月份格带当月支出和比例条，季度和年按列表列出，自定义可在连续月历上点选起止（#863）\n- 当日明细改成可上拉全屏的半屏弹窗，带一周柱状图和本月日均对比，可直接在流水中打开这一天（#863）\n- 原生产物跟随所选时间范围实时查询，并且可以放到首页（#862）\n- 账本助手侧边栏改为整页平移，拖动全程跟手，圆角贴合本机屏幕（#865）\n- 购买时带上本次安装的标识；隐私说明写明内置模型的用量记录和保存期限（#864）\n\n## 修复\n- 设备验证失败后，回到前台或读取额度时会自动重试，不再一直提示「需要先完成设备验证」（#866）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.15/LedgerMobile-0.2.15-215-SideStore.ipa",
+          "size": 40233172,
+          "sha256": "d6966cd0775f53f1ce8ea212b1fa23b1e495393283774f0ddfb706fc95a03155",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.14",
           "buildVersion": "214",
           "date": "2026-12-08T03:44:54Z",
@@ -344,11 +354,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.14",
-      "versionDate": "2026-12-08T03:44:54Z",
-      "versionDescription": "## 修复\n- 修复账本助手冷启动后第一次点输入框时，小豆被顶进标题栏、位置偏上的问题；现在小豆随键盘一起平稳上移（#860）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.14/LedgerMobile-0.2.14-214-SideStore.ipa",
-      "size": 40011875
+      "version": "0.2.15",
+      "versionDate": "2026-12-08T09:52:51Z",
+      "versionDescription": "## 改进\n- 长按账本助手输入框直接开始语音输入，松开转成文字；轻点仍是正常编辑，弹键盘不再卡顿（#867）\n- 重做时间范围选择：月份格带当月支出和比例条，季度和年按列表列出，自定义可在连续月历上点选起止（#863）\n- 当日明细改成可上拉全屏的半屏弹窗，带一周柱状图和本月日均对比，可直接在流水中打开这一天（#863）\n- 原生产物跟随所选时间范围实时查询，并且可以放到首页（#862）\n- 账本助手侧边栏改为整页平移，拖动全程跟手，圆角贴合本机屏幕（#865）\n- 购买时带上本次安装的标识；隐私说明写明内置模型的用量记录和保存期限（#864）\n\n## 修复\n- 设备验证失败后，回到前台或读取额度时会自动重试，不再一直提示「需要先完成设备验证」（#866）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.15/LedgerMobile-0.2.15-215-SideStore.ipa",
+      "size": 40233172
     }
   ],
   "news": []
