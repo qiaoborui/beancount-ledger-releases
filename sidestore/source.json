@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "buildVersion": "214",
+          "date": "2026-12-08T03:44:54Z",
+          "localizedDescription": "## 修复\n- 修复账本助手冷启动后第一次点输入框时，小豆被顶进标题栏、位置偏上的问题；现在小豆随键盘一起平稳上移（#860）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.14/LedgerMobile-0.2.14-214-SideStore.ipa",
+          "size": 40011875,
+          "sha256": "4cf023668c8f530153aa596936d763dde521eb9829cf09e56d8d0d10f1a2c4f8",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.13",
           "buildVersion": "213",
           "date": "2026-12-07T17:07:19Z",
@@ -334,11 +344,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.13",
-      "versionDate": "2026-12-07T17:07:19Z",
-      "versionDescription": "## 新功能\n- 小豆跟着对话走：开聊后飞到状态行，答完站在操作按钮前；工具调用挂在步骤线上，调用多时自动收起、同类合并（#856）\n- 底栏长按菜单按页面给出操作（新对话、周报/月报、导入等），App 图标长按可进入演示模式（#857）\n## 改进\n- 账本助手空页面点输入框时，小豆和问候语跟着键盘上移，不再直接消失（#858）\n- 思考和工具详情的展开收起更顺，不再出现合不上、留白或文字重叠（#856）\n## 修复\n- 补上启动页小豆滑到账本助手的动画，0.2.12 中缺失（#855）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.13/LedgerMobile-0.2.13-213-SideStore.ipa",
-      "size": 40011134
+      "version": "0.2.14",
+      "versionDate": "2026-12-08T03:44:54Z",
+      "versionDescription": "## 修复\n- 修复账本助手冷启动后第一次点输入框时，小豆被顶进标题栏、位置偏上的问题；现在小豆随键盘一起平稳上移（#860）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.14/LedgerMobile-0.2.14-214-SideStore.ipa",
+      "size": 40011875
     }
   ],
   "news": []
