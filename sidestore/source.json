@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.18",
+          "buildVersion": "218",
+          "date": "2026-12-09T02:33:16Z",
+          "localizedDescription": "## 修复\n- 修复账本助手历史记录顺序会跳变的问题：点开对话、来回切换，或回答结束时，列表不再乱序，历史按最近一次提问时间排列（#870）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.18/LedgerMobile-0.2.18-218-SideStore.ipa",
+          "size": 53687371,
+          "sha256": "c581656f8609a8b916ca1e4f50a04f5c9a08e1d37619305070f863ee5278f453",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.17",
           "buildVersion": "217",
           "date": "2026-12-08T23:38:18Z",
@@ -364,11 +374,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.17",
-      "versionDate": "2026-12-08T23:38:18Z",
-      "versionDescription": "## 改进\n- 内置 Linux 换成新引擎：运行真正的 Linux 内核，命令执行、启动进程和读写文件明显更快（#869）\n- 流水页顶部更清爽：类型筛选改为下划线标签，搜索框改为灰底，不再叠多层玻璃（#868）\n\n## 注意\n- 升级后需要在 助手设置 → 内置 Linux 里重新下载一次系统，之前装在系统里的软件和 /root 里的文件不会保留（#869）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.17/LedgerMobile-0.2.17-217-SideStore.ipa",
-      "size": 53685791
+      "version": "0.2.18",
+      "versionDate": "2026-12-09T02:33:16Z",
+      "versionDescription": "## 修复\n- 修复账本助手历史记录顺序会跳变的问题：点开对话、来回切换，或回答结束时，列表不再乱序，历史按最近一次提问时间排列（#870）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.18/LedgerMobile-0.2.18-218-SideStore.ipa",
+      "size": 53687371
     }
   ],
   "news": []
