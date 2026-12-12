@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.19",
+          "buildVersion": "219",
+          "date": "2026-12-12T02:59:54Z",
+          "localizedDescription": "## 改进\n- 技能页和记忆页改成紧凑的素白风格：技能页顶部显示已开启数量、支持搜索，详情页有「让助手使用」开关、行数和大小；记忆页显示文件数与总大小、容量条，记忆文件按文件夹分组显示大小和更新时间（#875）\n- 产物页改成紧凑列表，一屏能看到 5 个以上产物，去掉模糊到读不出内容的预览（#873）\n- 底部标签栏可以按住拖动，手指划过哪个标签页面就切到哪一页，并浮出该页名字，换页带 0.18 秒交叉淡入淡出（#877）\n- 账本助手动效统一到 LedgerMotion 并遵守系统的减弱动态效果：发送按钮箭头与停止图标淡入替换，新对话按钮弹出，豆豆会看你输入、点头、按住压扁，工具运行时举起放大镜（#874）\n- 账本助手右上角空会话只显示三点，发消息后胶囊里多出新对话按钮（#872）\n\n## 修复\n- 修复锁屏时读不到钥匙串、账本助手误报没设置 API Key 的问题；API Key 改用 AfterFirstUnlock 存储，旧条目读到时自动迁移（#871）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.19/LedgerMobile-0.2.19-219-SideStore.ipa",
+          "size": 53760979,
+          "sha256": "86a40a75919a3a3bc8ee13f553a19786aac8804c56eef812c58dd160a2d38143",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.18",
           "buildVersion": "218",
           "date": "2026-12-09T02:33:16Z",
@@ -374,11 +384,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.18",
-      "versionDate": "2026-12-09T02:33:16Z",
-      "versionDescription": "## 修复\n- 修复账本助手历史记录顺序会跳变的问题：点开对话、来回切换，或回答结束时，列表不再乱序，历史按最近一次提问时间排列（#870）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.18/LedgerMobile-0.2.18-218-SideStore.ipa",
-      "size": 53687371
+      "version": "0.2.19",
+      "versionDate": "2026-12-12T02:59:54Z",
+      "versionDescription": "## 改进\n- 技能页和记忆页改成紧凑的素白风格：技能页顶部显示已开启数量、支持搜索，详情页有「让助手使用」开关、行数和大小；记忆页显示文件数与总大小、容量条，记忆文件按文件夹分组显示大小和更新时间（#875）\n- 产物页改成紧凑列表，一屏能看到 5 个以上产物，去掉模糊到读不出内容的预览（#873）\n- 底部标签栏可以按住拖动，手指划过哪个标签页面就切到哪一页，并浮出该页名字，换页带 0.18 秒交叉淡入淡出（#877）\n- 账本助手动效统一到 LedgerMotion 并遵守系统的减弱动态效果：发送按钮箭头与停止图标淡入替换，新对话按钮弹出，豆豆会看你输入、点头、按住压扁，工具运行时举起放大镜（#874）\n- 账本助手右上角空会话只显示三点，发消息后胶囊里多出新对话按钮（#872）\n\n## 修复\n- 修复锁屏时读不到钥匙串、账本助手误报没设置 API Key 的问题；API Key 改用 AfterFirstUnlock 存储，旧条目读到时自动迁移（#871）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.19/LedgerMobile-0.2.19-219-SideStore.ipa",
+      "size": 53760979
     }
   ],
   "news": []
