@@ -34,6 +34,16 @@
       },
       "versions": [
         {
+          "version": "0.2.24",
+          "buildVersion": "224",
+          "date": "2026-12-20T13:57:25Z",
+          "localizedDescription": "## 新功能\n- 账本助手的回复可以带互动组件（visual-jsx），用滑块、开关、选项和按钮直接操作，边写边显示（#894）\n## 改进\n- 账户详情页重新设计：顶部余额卡片、按余额范围缩放的趋势图和按日期分组的流水（#891）\n- 暗色模式改为「素白·夜」：暖炭灰底色、纸白文字和更柔和的收支色（#890）\n- 本地账本只用 Face ID / Touch ID 解锁，不再回退设备密码；识别失败或锁定后可在 App 内无限重试（#893）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.24/LedgerMobile-0.2.24-224-SideStore.ipa",
+          "size": 51306245,
+          "sha256": "25bad956bb0e25e05a4553edca81b1e991039360a78fe346d65ec2b521c6f52f",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.23",
           "buildVersion": "223",
           "date": "2026-12-17T10:54:50Z",
@@ -404,11 +414,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.23",
-      "versionDate": "2026-12-17T10:54:50Z",
-      "versionDescription": "## 新功能\n- 首次打开加入四页功能介绍动画（#879）\n- 新增 Mac Catalyst 版本：本地账本、内置 Linux 和 Mac 窗口工具栏（#886）\n## 改进\n- 主应用导航改用 UIKit，页面切换更稳（#880）\n- 账本助手多轮工具调用时滚动不再卡顿、不再发烫（#881）\n- 账本助手长对话进一步减少卡顿；App 更新后首次启动不再重新导出账本（#884）\n- 本月支出预估不再被大额和固定支出带偏（#882）\n- 账本助手侧边栏开合时页面不再跟着滑动，改为直接覆盖（#885）\n- iOS 账本引擎换用 Rust 实现的 rustledger，替换内置 Python Beancount 运行时（#887）\n- 记账后注册账本模型更快，助手文件不再拖慢每次请求（#888）\n## 修复\n- 支出预估不再把退款外推，改名的固定支出只算一次（#883）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.23/LedgerMobile-0.2.23-223-SideStore.ipa",
-      "size": 51240911
+      "version": "0.2.24",
+      "versionDate": "2026-12-20T13:57:25Z",
+      "versionDescription": "## 新功能\n- 账本助手的回复可以带互动组件（visual-jsx），用滑块、开关、选项和按钮直接操作，边写边显示（#894）\n## 改进\n- 账户详情页重新设计：顶部余额卡片、按余额范围缩放的趋势图和按日期分组的流水（#891）\n- 暗色模式改为「素白·夜」：暖炭灰底色、纸白文字和更柔和的收支色（#890）\n- 本地账本只用 Face ID / Touch ID 解锁，不再回退设备密码；识别失败或锁定后可在 App 内无限重试（#893）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.24/LedgerMobile-0.2.24-224-SideStore.ipa",
+      "size": 51306245
     }
   ],
   "news": []
