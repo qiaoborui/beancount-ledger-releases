@@ -26,13 +26,23 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSCameraUsageDescription": "拍摄票据或账单照片，交给账本助手识别记账。",
+          "NSCameraUsageDescription": "拍摄票据或账单照片，交给 Pilot 识别记账。",
           "NSFaceIDUsageDescription": "使用 Face ID 解锁受保护的账本金额和财务数据。",
-          "NSMicrophoneUsageDescription": "用语音向账本助手提问或记账，录音只用于转成文字，不会保存。",
-          "NSSpeechRecognitionUsageDescription": "把你说的话转成文字，放进账本助手的输入框。"
+          "NSMicrophoneUsageDescription": "用语音向 Pilot 提问或记账，录音只用于转成文字，不会保存。",
+          "NSSpeechRecognitionUsageDescription": "把你说的话转成文字，放进 Pilot 的输入框。"
         }
       },
       "versions": [
+        {
+          "version": "0.2.25",
+          "buildVersion": "225",
+          "date": "2026-12-22T12:28:27Z",
+          "localizedDescription": "## 新功能\n- 用了不支持插件的账本现在可以只读打开，页面会写明哪些插件没有运行（#900）\n- Pilot 附件支持预览，图片直接显示缩略图（#897）\n- 新建账本后，Pilot 用卡片介绍能做什么（#899）\n## 改进\n- 账本助手更名为 Pilot（#896）\n- 重做 Pilot 和「更多」页，统一全 App 的字号、间距和配色（#898）\n- 底部标签栏不再透出后面的内容，过渡更柔和（#895）\n## 修复\n- 启动画面淡出时，点击首页按钮不再没反应（#901）\n- 导入时编辑的输入框不再被键盘挡住（#892）\n- 批量打标签时不再丢失已输入的内容（#892）\n- 从外部链接打开的页面不再被「更多」首页盖掉（#892）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.25/LedgerMobile-0.2.25-225-SideStore.ipa",
+          "size": 51377958,
+          "sha256": "c074eb13bb76d134b51d82a16b4064ee80110a5ccfcad16ed271a1d0d9caa32b",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.2.24",
           "buildVersion": "224",
@@ -414,11 +424,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.24",
-      "versionDate": "2026-12-20T13:57:25Z",
-      "versionDescription": "## 新功能\n- 账本助手的回复可以带互动组件（visual-jsx），用滑块、开关、选项和按钮直接操作，边写边显示（#894）\n## 改进\n- 账户详情页重新设计：顶部余额卡片、按余额范围缩放的趋势图和按日期分组的流水（#891）\n- 暗色模式改为「素白·夜」：暖炭灰底色、纸白文字和更柔和的收支色（#890）\n- 本地账本只用 Face ID / Touch ID 解锁，不再回退设备密码；识别失败或锁定后可在 App 内无限重试（#893）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.24/LedgerMobile-0.2.24-224-SideStore.ipa",
-      "size": 51306245
+      "version": "0.2.25",
+      "versionDate": "2026-12-22T12:28:27Z",
+      "versionDescription": "## 新功能\n- 用了不支持插件的账本现在可以只读打开，页面会写明哪些插件没有运行（#900）\n- Pilot 附件支持预览，图片直接显示缩略图（#897）\n- 新建账本后，Pilot 用卡片介绍能做什么（#899）\n## 改进\n- 账本助手更名为 Pilot（#896）\n- 重做 Pilot 和「更多」页，统一全 App 的字号、间距和配色（#898）\n- 底部标签栏不再透出后面的内容，过渡更柔和（#895）\n## 修复\n- 启动画面淡出时，点击首页按钮不再没反应（#901）\n- 导入时编辑的输入框不再被键盘挡住（#892）\n- 批量打标签时不再丢失已输入的内容（#892）\n- 从外部链接打开的页面不再被「更多」首页盖掉（#892）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.25/LedgerMobile-0.2.25-225-SideStore.ipa",
+      "size": 51377958
     }
   ],
   "news": []
