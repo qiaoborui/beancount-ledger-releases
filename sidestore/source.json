@@ -26,13 +26,23 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSCameraUsageDescription": "拍摄票据或账单照片，交给 Pilot 识别记账。",
+          "NSCameraUsageDescription": "拍摄票据或账单照片，交给 Pilot 识别记账，或存为账本附件。",
           "NSFaceIDUsageDescription": "使用 Face ID 解锁受保护的账本金额和财务数据。",
           "NSMicrophoneUsageDescription": "用语音向 Pilot 提问或记账，录音只用于转成文字，不会保存。",
           "NSSpeechRecognitionUsageDescription": "把你说的话转成文字，放进 Pilot 的输入框。"
         }
       },
       "versions": [
+        {
+          "version": "0.2.26",
+          "buildVersion": "226",
+          "date": "2026-12-24T01:51:46Z",
+          "localizedDescription": "## 新功能\n- 周期记账：房租、订阅、工资设一次规则，到期后确认金额和日期即可入账，也可以跳过或暂停；到期提醒默认关闭（#905）\n- 附件页：从文件、照片或相机添加票据并关联交易，按时间或账户查看，也会列出找不到文件的记录（#911）\n- Pilot「试试」里的建议可以标「不喜欢」，之后少推荐同类问题（#910）\n## 改进\n- 重做手动记账：直接选「从哪到哪」，拆分时自动配平，保存前先看改动；分类和账户按最近使用次数排序（#909）\n- 重做事件页：按年份查看，每个事件有总额、每日图表、分类、附件和逐日流水（#911）\n- 重做分类管理：图标网格，点一下就能改名、换图标或停用，合并、移动和拆分可以交给 Pilot（#907）\n- 账户页直接显示核平状态；账户详情列出最近一次断言、差额和之后的流水（#908）\n- 流水页会提前读取后面的内容，滚动翻页更顺（#903）\n- 精简收支分析和「更多」页，移除周报和月报（#906）\n## 修复\n- 概览里的净资产、资产与负债和币种分布现在跟随所选期间，与账户页一致（#904）\n- 在账户详情的余额趋势图上滑动时，页面现在可以滚动（#911）",
+          "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.26/LedgerMobile-0.2.26-226-SideStore.ipa",
+          "size": 52261990,
+          "sha256": "d3753bb39f414ebe5ff10e1ec28799e421288a062718db811c7abacecead238e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.2.25",
           "buildVersion": "225",
@@ -424,11 +434,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.25",
-      "versionDate": "2026-12-22T12:28:27Z",
-      "versionDescription": "## 新功能\n- 用了不支持插件的账本现在可以只读打开，页面会写明哪些插件没有运行（#900）\n- Pilot 附件支持预览，图片直接显示缩略图（#897）\n- 新建账本后，Pilot 用卡片介绍能做什么（#899）\n## 改进\n- 账本助手更名为 Pilot（#896）\n- 重做 Pilot 和「更多」页，统一全 App 的字号、间距和配色（#898）\n- 底部标签栏不再透出后面的内容，过渡更柔和（#895）\n## 修复\n- 启动画面淡出时，点击首页按钮不再没反应（#901）\n- 导入时编辑的输入框不再被键盘挡住（#892）\n- 批量打标签时不再丢失已输入的内容（#892）\n- 从外部链接打开的页面不再被「更多」首页盖掉（#892）",
-      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.25/LedgerMobile-0.2.25-225-SideStore.ipa",
-      "size": 51377958
+      "version": "0.2.26",
+      "versionDate": "2026-12-24T01:51:46Z",
+      "versionDescription": "## 新功能\n- 周期记账：房租、订阅、工资设一次规则，到期后确认金额和日期即可入账，也可以跳过或暂停；到期提醒默认关闭（#905）\n- 附件页：从文件、照片或相机添加票据并关联交易，按时间或账户查看，也会列出找不到文件的记录（#911）\n- Pilot「试试」里的建议可以标「不喜欢」，之后少推荐同类问题（#910）\n## 改进\n- 重做手动记账：直接选「从哪到哪」，拆分时自动配平，保存前先看改动；分类和账户按最近使用次数排序（#909）\n- 重做事件页：按年份查看，每个事件有总额、每日图表、分类、附件和逐日流水（#911）\n- 重做分类管理：图标网格，点一下就能改名、换图标或停用，合并、移动和拆分可以交给 Pilot（#907）\n- 账户页直接显示核平状态；账户详情列出最近一次断言、差额和之后的流水（#908）\n- 流水页会提前读取后面的内容，滚动翻页更顺（#903）\n- 精简收支分析和「更多」页，移除周报和月报（#906）\n## 修复\n- 概览里的净资产、资产与负债和币种分布现在跟随所选期间，与账户页一致（#904）\n- 在账户详情的余额趋势图上滑动时，页面现在可以滚动（#911）",
+      "downloadURL": "https://github.com/qiaoborui/beancount-ledger-releases/releases/download/v0.2.26/LedgerMobile-0.2.26-226-SideStore.ipa",
+      "size": 52261990
     }
   ],
   "news": []
